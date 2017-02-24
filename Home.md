@@ -1,10 +1,9 @@
 These are my own notes which should help you setup your own system. I used Ubuntu 14.04 LTS.
 
-`test`
+
 
 Firewall:
-`
-# !/bin/bash
+`# !/bin/bash
 iptables -F
 iptables -X
 iptables -N LOGGING
@@ -30,8 +29,7 @@ iptables -A INPUT -s 0.0.0.0/0 -d 0.0.0.0/0 -p tcp --dport 443 -i eth0 -j ACCEPT
 iptables -A INPUT -s 0.0.0.0/0 -d 0.0.0.0/0 -p icmp -j ACCEPT
  
 # Allow established, related inkomende verbindingen
-iptables -A INPUT -i eth0 -m state --state ESTABLISHED,RELATED -j ACCEPT
-`
+iptables -A INPUT -i eth0 -m state --state ESTABLISHED,RELATED -j ACCEPT`
 Required software:
 
 `
