@@ -1,4 +1,4 @@
-These are my own notes which should help you setup your own system. I used Ubuntu 14.04 LTS.
+These are my own notes which should help you setup your own system. I used Ubuntu 14.04 LTS with Python 2.7.6.
 This should get you up and running; make sure to double check stuff and do things better if possible.
 
 Firewall (/root/scripts/firewall.sh):
