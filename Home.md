@@ -1,6 +1,7 @@
 These are my own notes which should help you setup your own system. I used Ubuntu 14.04 LTS.
+This should get you up and running; make sure to double check stuff and do things better if possible.
 
-### Firewall
+Firewall (/root/scripts/firewall.sh):
 ```
 # !/bin/bash
 iptables -F
@@ -29,6 +30,19 @@ iptables -A INPUT -s 0.0.0.0/0 -d 0.0.0.0/0 -p icmp -j ACCEPT
  
 # Allow established, related inkomende verbindingen
 iptables -A INPUT -i eth0 -m state --state ESTABLISHED,RELATED -j ACCEPT
+```
+
+clear firewall (/root/scripts/iptables_clean.sh):
+```
+# !/bin/bash
+
+iptables -P INPUT ACCEPT
+iptables -P OUTPUT ACCEPT
+iptables -P FORWARD ACCEPT
+iptables -F
+iptables -X
+
+#EOF
 ```
 
 Required software:
