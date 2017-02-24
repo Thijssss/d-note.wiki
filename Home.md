@@ -1,6 +1,6 @@
 These are my own notes which should help you setup your own system. I used Ubuntu 14.04 LTS.
 
-Firewall:
+### Firewall
 ```
 # !/bin/bash
 iptables -F
