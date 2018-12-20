@@ -47,7 +47,7 @@ iptables -X
 
 Required software:
 ```
-apt-get install htop apache2 open-vm-tools ntp unzip python-flask python-crypto python-setuptools libapache2-mod-wsgi
+apt-get install htop apache2 open-vm-tools ntp unzip python-flask python-crypto python-setuptools libapache2-mod-wsgi uwsgi
 ```
 
 D-Note install
