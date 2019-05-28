@@ -22,7 +22,7 @@ iptables -A LOGGING -m limit --limit 2/min -j LOG --log-prefix "iptables-http-co
 iptables -A LOGGING -p tcp -j REJECT --reject-with tcp-reset
  
 # web Public Internet
-iptables -A INPUT -s 0.0.0.0/0 -d 0.0.0.0/0 -p tcp ----dport 80 -i eth0 -j ACCEPT
+iptables -A INPUT -s 0.0.0.0/0 -d 0.0.0.0/0 -p tcp --dport 80 -i eth0 -j ACCEPT
 iptables -A INPUT -s 0.0.0.0/0 -d 0.0.0.0/0 -p tcp --dport 443 -i eth0 -j ACCEPT
  
 # Reply op ICMP pings
